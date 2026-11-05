@@ -18,8 +18,9 @@ import DATA_FA2026 from "./data/IndexedTotalFA2025-26.json";
 import DATA_WI2026 from "./data/IndexedTotalWI2025-26.json";
 import DATA_SP2026 from "./data/IndexedTotalSP2025-26.json";
 import DATA_FA2027 from "./data/IndexedTotalFA2026-27.json";
+import DATA_WI2027 from "./data/IndexedTotalWI2026-27.json";
 
-const CURRENT_TERM = "/fa2027";
+const CURRENT_TERM = "/wi2027";
 
 const courseDataSources: { [key: string]: { [key: string]: CourseData } } = {
   "/fa2023": DATA_FA2023,
@@ -35,6 +36,7 @@ const courseDataSources: { [key: string]: { [key: string]: CourseData } } = {
   "/wi2026": DATA_WI2026,
   "/sp2026": DATA_SP2026,
   "/fa2027": DATA_FA2027,
+  "/wi2027": DATA_WI2027
 };
 
 export const AllCourses = createContext<CourseIndex>({});
